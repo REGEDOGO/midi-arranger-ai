@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/audioEngine.ts","./src/main.tsx","./src/types.ts","./src/components/AiArrangeModal.tsx","./src/components/BrowserPanel.tsx","./src/components/ChannelRack.tsx","./src/components/MixerView.tsx","./src/components/PianoRollView.tsx","./src/components/PlaylistView.tsx","./src/components/TopToolbar.tsx"],"version":"5.9.3"}
